@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Compass (GUI) & Atlas Data Explorer](https://mongodb.com)**  
-
-  Official graphical interface for MongoDB offering visual document exploration, drag-and-drop aggregation pipeline building, real-time schema analysis, index optimization, and natural-language query generation.
-
-
-
-- **[TablePlus](https://tableplus.com)**  
-
-  Fast, native desktop database GUI and query explorer for macOS, Windows, and Linux supporting PostgreSQL, MySQL, SQLite, Redis, MongoDB, and ClickHouse with inline spreadsheet editing and safe-mode query previews.
-
-
-
-- **[DataGrip (JetBrains)](https://jetbrains.com)**  
-
-  Full-featured cross-platform database IDE providing intelligent context-aware SQL completion, query refactoring, visual execution plan diagrams, schema diffs, and multi-engine support.
-
-
-
-- **[DBeaver Enterprise / CloudBeaver Enterprise](https://dbeaver.com)**  
-
-  Commercial edition of the universal database tool adding native NoSQL/BigData drivers (MongoDB, Cassandra, Redis, DynamoDB), visual query builders, analytical charts, and enterprise team collaboration.
-
-
-
-- **[Studio 3T](https://studio3t.com)**  
-
-  Comprehensive GUI and query explorer built for MongoDB featuring visual drag-and-drop query building, SQL-to-MongoDB query translation, schema exploration, and multi-format data import/export.
-
-
-
-- **[NoSQLBooster](https://nosqlbooster.com)**  
-
-  Cross-platform GUI tool for MongoDB featuring an embedded Node.js runtime, IntelliSense code completion, SQL query support for MongoDB, visual explain plans, and fluent query builders.
-
-
-
-- **[Navicat Premium](https://navicat.com)**  
-
-  Long-standing commercial multi-database administration and query explorer GUI enabling simultaneous connections to MySQL, PostgreSQL, MongoDB, Oracle, SQLite, SQL Server, and Redis with visual data modeling.
-
-
-
-- **[Outerbase](https://outerbase.com)**  
-
-  Modern cloud-hosted web database interface and collaborative query explorer allowing teams to inspect tables, edit rows inline, run AI-assisted SQL queries, and share interactive data views.
-
-
-
-- **[Beekeeper Studio Ultimate](https://beekeeperstudio.io)**  
-
-  Commercial tier of the modern cross-platform SQL editor adding Oracle, Cassandra, and ClickHouse drivers, cloud workspace sync, JSON row viewers, and multi-table import/export tools.
-
-
-
-- **[PopSQL](https://popsql.com)**  
-
-  Collaborative cloud SQL editor and query explorer designed for teams to write, share, schedule, and visualize database queries in real time with shared query folders.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[MongoDB Compass (GUI) & Atlas Data Explorer](https://mongodb.com)** | Official graphical interface for MongoDB offering visual document exploration, drag-and-drop aggregation pipeline building, real-time schema analysis, index optimization, and natural-language query generation. | Compass GUI: $0; Atlas Flex Tier: ~$8–$30/mo (Dedicated M10+ starts at $0.08/hr / ~$58/mo) | Atlas Free Tier (M0): $0 forever, 512 MB storage, 100 ops/sec, 500 concurrent connections, 10 GB/wk transfer, pauses after 30 days inactivity | ~$2.46B–$2.5B annual revenue (FY2026); ~$20.7B–$27B market cap |
+| **[DataGrip (JetBrains)](https://jetbrains.com)** | Full-featured cross-platform database IDE providing intelligent context-aware SQL completion, query refactoring, visual execution plan diagrams, schema diffs, and multi-engine support. | $10.90/mo or $109/yr (Individual); $25.90/user/mo or $259/user/yr (Organization) | 30-day free trial (commercial); $0 forever for non-commercial use (learning, hobby, open-source) | ~$600M–$700M+ annual revenue (private, bootstrapped) |
+| **[DBeaver Enterprise / CloudBeaver Enterprise](https://dbeaver.com)** | Commercial edition of the universal database tool adding native NoSQL/BigData drivers (MongoDB, Cassandra, Redis, DynamoDB), visual query builders, analytical charts, and enterprise team collaboration. | $26/user/mo or $255/user/yr | 14-day free trial (full PRO features, no credit card required) | ~$10M–$25M est. annual revenue ($6M Seed raised) |
+| **[Studio 3T](https://studio3t.com)** | Comprehensive GUI and query explorer built for MongoDB featuring visual drag-and-drop query building, SQL-to-MongoDB query translation, schema exploration, and multi-format data import/export. | $499/user/yr (Professional); $699/user/yr (Ultimate) | 14-day free trial (all Ultimate features); Free Community Edition for non-commercial/personal use | ~$12.3M est. annual revenue ($13M+ ARR) |
+| **[TablePlus](https://tableplus.com)** | Fast, native desktop database GUI and query explorer for macOS, Windows, and Linux supporting PostgreSQL, MySQL, SQLite, Redis, MongoDB, and ClickHouse with inline spreadsheet editing and safe-mode query previews. | $99 one-time (Basic, 1 device, 1 yr updates); $129 (Standard, 2 devices); $79/seat (Team, min 3 seats) | $0 forever: max 2 open tabs, 2 open workspace windows, 2 advanced filters (filters unavailable on free Windows), 1 metrics board | ~$2M est. annual revenue (private, bootstrapped) |
+| **[PopSQL](https://popsql.com)** | Collaborative cloud SQL editor and query explorer designed for teams to write, share, schedule, and visualize database queries in real time with shared query folders. | $19/editor/mo (Premium, billed monthly) | $0 forever: max 10 queries, 2 database connections, 2 dashboards, 2 weekly schedules, 10 dbt actions, 1-day version history, 1-hr run history | ~$1.9M est. ARR; ~$28.9M est. valuation ($17.6M raised) |
+| **[Outerbase](https://outerbase.com)** | Modern cloud-hosted web database interface and collaborative query explorer allowing teams to inspect tables, edit rows inline, run AI-assisted SQL queries, and share interactive data views. | $9/user/mo (Hobby); $30/user/mo (Pro) | $0 forever: 1 transactional database (no data warehouses), 10 EZQL queries/month | ~$440K est. ARR (acquired by Cloudflare in April 2025) |
+| **[Navicat Premium](https://navicat.com)** | Long-standing commercial multi-database administration and query explorer GUI enabling simultaneous connections to MySQL, PostgreSQL, MongoDB, Oracle, SQLite, SQL Server, and Redis with visual data modeling. | $99.99/mo, $999.99/yr, or $1,999 perpetual (Enterprise); $999 perpetual (Non-Commercial) | 14-day free trial (full features); Navicat Premium Lite is $0 forever for basic tasks (max 5 free accounts per org) | Undisclosed (private, bootstrapped by PremiumSoft since 1999) |
+| **[Beekeeper Studio Ultimate](https://beekeeperstudio.io)** | Commercial tier of the modern cross-platform SQL editor adding Oracle, Cassandra, and ClickHouse drivers, cloud workspace sync, JSON row viewers, and multi-table import/export tools. | $18/user/mo or $108/user/yr (Indie); $28/user/mo or $168/user/yr (Professional) | 14-day free trial (no credit card or account required) | Undisclosed (indie-bootstrapped) |
+| **[NoSQLBooster](https://nosqlbooster.com)** | Cross-platform GUI tool for MongoDB featuring an embedded Node.js runtime, IntelliSense code completion, SQL query support for MongoDB, visual explain plans, and fluent query builders. | $239/user one-time (Commercial); ~$119–$129 (Personal) | 30-day full-featured trial, then reverts to Free Edition ($0 forever, excludes Kerberos/LDAP, CLI/Task Scheduler, code conversion, and AI features) | Undisclosed (private, bootstrapped) |
 
 
 
