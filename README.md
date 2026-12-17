@@ -5,7 +5,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-GUI-Query-Explorer/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-GUI-Query-Explorer?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-GUI-Query-Explorer/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-GUI-Query-Explorer?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -61,90 +61,90 @@ The **Database Administration & Development Tools** market is estimated at **$2.
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Supabase Studio (Self-Hosted)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase Studio (Self-Hosted)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source web-based PostgreSQL GUI offering spreadsheet-style table browsing, foreign-key relationship exploration, SQL snippet execution, and local Docker deployment.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that turns any existing PostgreSQL, MySQL, SQL Server, SQLite, or MariaDB database into a collaborative visual spreadsheet and relational explorer.
 
-- **[DBeaver Community Edition](https://github.com/dbeaver/dbeaver)** [![GitHub stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
+- **[DBeaver Community Edition](https://github.com/dbeaver/dbeaver)** [![GitHub_Stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
   Flagship open-source, cross-platform database GUI and SQL query explorer supporting virtually any database with a JDBC driver, complete with ER diagrams, visual data editors, and metadata browsers.
 
-- **[DrawDB](https://github.com/drawdb-io/drawdb)** [![GitHub stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=social&color=white)](https://github.com/drawdb-io/drawdb/stargazers)  
+- **[DrawDB](https://github.com/drawdb-io/drawdb)** [![GitHub_Stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=social&color=white)](https://github.com/drawdb-io/drawdb/stargazers)  
   Free, browser-based visual ER diagram editor and SQL schema explorer requiring zero installation or account setup.
 
-- **[DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)** [![GitHub stars](https://img.shields.io/github/stars/sqlitebrowser/sqlitebrowser?style=social&color=white)](https://github.com/sqlitebrowser/sqlitebrowser/stargazers)  
+- **[DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlitebrowser/sqlitebrowser?style=social&color=white)](https://github.com/sqlitebrowser/sqlitebrowser/stargazers)  
   High-quality, visual open-source desktop tool to create, design, browse, and query SQLite database files using a familiar spreadsheet-like interface.
 
-- **[Beekeeper Studio Community](https://github.com/beekeeper-studio/beekeeper-studio)** [![GitHub stars](https://img.shields.io/github/stars/beekeeper-studio/beekeeper-studio?style=social&color=white)](https://github.com/beekeeper-studio/beekeeper-studio/stargazers)  
+- **[Beekeeper Studio Community](https://github.com/beekeeper-studio/beekeeper-studio)** [![GitHub_Stars](https://img.shields.io/github/stars/beekeeper-studio/beekeeper-studio?style=social&color=white)](https://github.com/beekeeper-studio/beekeeper-studio/stargazers)  
   Sleek, modern, open-source cross-platform SQL editor and database manager for PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, and Redshift with tabbed query workspaces.
 
-- **[ChartDB](https://github.com/chartdb/chartdb)** [![GitHub stars](https://img.shields.io/github/stars/chartdb/chartdb?style=social&color=white)](https://github.com/chartdb/chartdb/stargazers)  
+- **[ChartDB](https://github.com/chartdb/chartdb)** [![GitHub_Stars](https://img.shields.io/github/stars/chartdb/chartdb?style=social&color=white)](https://github.com/chartdb/chartdb/stargazers)  
   Open-source web-based database schema explorer and diagramming editor that visualizes your entire database ER diagram using a single "smart query" and exports DDL scripts.
 
-- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub_Stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
   Open-source database DevSecOps and web-based SQL editor platform for teams, offering schema migration workflows, SQL review, and multi-database query exploration.
 
-- **[RedisInsight](https://github.com/redis/RedisInsight)** [![GitHub stars](https://img.shields.io/github/stars/redis/RedisInsight?style=social&color=white)](https://github.com/redis/RedisInsight/stargazers)  
+- **[RedisInsight](https://github.com/redis/RedisInsight)** [![GitHub_Stars](https://img.shields.io/github/stars/redis/RedisInsight?style=social&color=white)](https://github.com/redis/RedisInsight/stargazers)  
   Official open-source developer GUI and query explorer for Redis and Redis Stack featuring visual key browsers, CLI workbench, memory analysis, and slowlog profiling.
 
-- **[phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin)** [![GitHub stars](https://img.shields.io/github/stars/phpmyadmin/phpmyadmin?style=social&color=white)](https://github.com/phpmyadmin/phpmyadmin/stargazers)  
+- **[phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin)** [![GitHub_Stars](https://img.shields.io/github/stars/phpmyadmin/phpmyadmin?style=social&color=white)](https://github.com/phpmyadmin/phpmyadmin/stargazers)  
   Classic, widely deployed open-source web-based query explorer and administration GUI for MySQL and MariaDB featuring visual query-by-example (QBE) and schema designers.
 
-- **[Adminer](https://github.com/vrana/adminer)** [![GitHub stars](https://img.shields.io/github/stars/vrana/adminer?style=social&color=white)](https://github.com/vrana/adminer/stargazers)  
+- **[Adminer](https://github.com/vrana/adminer)** [![GitHub_Stars](https://img.shields.io/github/stars/vrana/adminer?style=social&color=white)](https://github.com/vrana/adminer/stargazers)  
   Full-featured, single-file open-source PHP database explorer supporting MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle, and Elasticsearch with a minimal footprint.
 
-- **[Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace)** [![GitHub stars](https://img.shields.io/github/stars/Sequel-Ace/Sequel-Ace?style=social&color=white)](https://github.com/Sequel-Ace/Sequel-Ace/stargazers)  
+- **[Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace)** [![GitHub_Stars](https://img.shields.io/github/stars/Sequel-Ace/Sequel-Ace?style=social&color=white)](https://github.com/Sequel-Ace/Sequel-Ace/stargazers)  
   Fast, native macOS open-source database GUI and query explorer for MySQL and MariaDB, actively maintained by the community as the modern successor to Sequel Pro.
 
-- **[DbGate](https://github.com/dbgate/dbgate)** [![GitHub stars](https://img.shields.io/github/stars/dbgate/dbgate?style=social&color=white)](https://github.com/dbgate/dbgate/stargazers)  
+- **[DbGate](https://github.com/dbgate/dbgate)** [![GitHub_Stars](https://img.shields.io/github/stars/dbgate/dbgate?style=social&color=white)](https://github.com/dbgate/dbgate/stargazers)  
   Cross-platform desktop and web database explorer supporting MySQL, PostgreSQL, SQL Server, MongoDB, Redis, and SQLite with visual query designers, ER diagrams, and schema comparison tools.
 
-- **[HeidiSQL](https://github.com/HeidiSQL/HeidiSQL)** [![GitHub stars](https://img.shields.io/github/stars/HeidiSQL/HeidiSQL?style=social&color=white)](https://github.com/HeidiSQL/HeidiSQL/stargazers)  
+- **[HeidiSQL](https://github.com/HeidiSQL/HeidiSQL)** [![GitHub_Stars](https://img.shields.io/github/stars/HeidiSQL/HeidiSQL?style=social&color=white)](https://github.com/HeidiSQL/HeidiSQL/stargazers)  
   Fast, lightweight open-source desktop query explorer and database manager for MariaDB, MySQL, Microsoft SQL Server, PostgreSQL, and SQLite with batch table editing and privilege management.
 
-- **[Mongo Express](https://github.com/mongo-express/mongo-express)** [![GitHub stars](https://img.shields.io/github/stars/mongo-express/mongo-express?style=social&color=white)](https://github.com/mongo-express/mongo-express/stargazers)  
+- **[Mongo Express](https://github.com/mongo-express/mongo-express)** [![GitHub_Stars](https://img.shields.io/github/stars/mongo-express/mongo-express?style=social&color=white)](https://github.com/mongo-express/mongo-express/stargazers)  
   Lightweight, web-based open-source MongoDB GUI built with Node.js and Express for exploring databases, inspecting collections, editing BSON documents, and running queries in the browser.
 
-- **[CloudBeaver Community](https://github.com/dbeaver/cloudbeaver)** [![GitHub stars](https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white)](https://github.com/dbeaver/cloudbeaver/stargazers)  
+- **[CloudBeaver Community](https://github.com/dbeaver/cloudbeaver)** [![GitHub_Stars](https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white)](https://github.com/dbeaver/cloudbeaver/stargazers)  
   Lightweight open-source web-based database GUI built on the DBeaver platform for exploring schemas and executing SQL queries directly from a browser.
 
-- **[Mathesar](https://github.com/mathesar-foundation/mathesar)** [![GitHub stars](https://img.shields.io/github/stars/mathesar-foundation/mathesar?style=social&color=white)](https://github.com/mathesar-foundation/mathesar/stargazers)  
+- **[Mathesar](https://github.com/mathesar-foundation/mathesar)** [![GitHub_Stars](https://img.shields.io/github/stars/mathesar-foundation/mathesar?style=social&color=white)](https://github.com/mathesar-foundation/mathesar/stargazers)  
   Open-source, intuitive spreadsheet-like web interface for PostgreSQL databases, enabling non-technical users and developers to explore, filter, and edit relational data.
 
-- **[Sqlpad](https://github.com/sqlpad/sqlpad)** [![GitHub stars](https://img.shields.io/github/stars/sqlpad/sqlpad?style=social&color=white)](https://github.com/sqlpad/sqlpad/stargazers)  
+- **[Sqlpad](https://github.com/sqlpad/sqlpad)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlpad/sqlpad?style=social&color=white)](https://github.com/sqlpad/sqlpad/stargazers)  
   Self-hosted web-based SQL editor and query explorer for running queries and visualizing results with charts across PostgreSQL, MySQL, SQL Server, ClickHouse, and BigQuery.
 
-- **[WhoDB](https://github.com/clidey/whodb)** [![GitHub stars](https://img.shields.io/github/stars/clidey/whodb?style=social&color=white)](https://github.com/clidey/whodb/stargazers)  
+- **[WhoDB](https://github.com/clidey/whodb)** [![GitHub_Stars](https://img.shields.io/github/stars/clidey/whodb?style=social&color=white)](https://github.com/clidey/whodb/stargazers)  
   Lightweight, high-performance open-source database GUI written in Go and React featuring interactive schema graphs, conversational AI querying, and support for Postgres, MySQL, SQLite, MongoDB, and Redis.
 
-- **[LazySQL](https://github.com/jorgerojas26/lazysql)** [![GitHub stars](https://img.shields.io/github/stars/jorgerojas26/lazysql?style=social&color=white)](https://github.com/jorgerojas26/lazysql/stargazers)  
+- **[LazySQL](https://github.com/jorgerojas26/lazysql)** [![GitHub_Stars](https://img.shields.io/github/stars/jorgerojas26/lazysql?style=social&color=white)](https://github.com/jorgerojas26/lazysql/stargazers)  
   Cross-platform terminal-based (TUI) SQL database explorer written in Go with Vim-style keybindings, supporting PostgreSQL, MySQL, SQLite, and MSSQL.
 
-- **[sqlite-web](https://github.com/coleifer/sqlite-web)** [![GitHub stars](https://img.shields.io/github/stars/coleifer/sqlite-web?style=social&color=white)](https://github.com/coleifer/sqlite-web/stargazers)  
+- **[sqlite-web](https://github.com/coleifer/sqlite-web)** [![GitHub_Stars](https://img.shields.io/github/stars/coleifer/sqlite-web?style=social&color=white)](https://github.com/coleifer/sqlite-web/stargazers)  
   Lightweight, web-based SQLite database browser and query explorer written in Python.
 
-- **[pgAdmin 4](https://github.com/pgadmin-org/pgadmin4)** [![GitHub stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
+- **[pgAdmin 4](https://github.com/pgadmin-org/pgadmin4)** [![GitHub_Stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
   Official open-source web and desktop administration and query explorer platform for PostgreSQL featuring a graphical query tool, visual `EXPLAIN` analyzer, ERD generator, and server dashboards.
 
-- **[OmniDB](https://github.com/OmniDB/OmniDB)** [![GitHub stars](https://img.shields.io/github/stars/OmniDB/OmniDB?style=social&color=white)](https://github.com/OmniDB/OmniDB/stargazers)  
+- **[OmniDB](https://github.com/OmniDB/OmniDB)** [![GitHub_Stars](https://img.shields.io/github/stars/OmniDB/OmniDB?style=social&color=white)](https://github.com/OmniDB/OmniDB/stargazers)  
   Open-source browser-based workspace for managing and querying PostgreSQL, Oracle, MySQL, and MariaDB databases.
 
-- **[Antares SQL](https://github.com/antares-sql/antares)** [![GitHub stars](https://img.shields.io/github/stars/antares-sql/antares?style=social&color=white)](https://github.com/antares-sql/antares/stargazers)  
+- **[Antares SQL](https://github.com/antares-sql/antares)** [![GitHub_Stars](https://img.shields.io/github/stars/antares-sql/antares?style=social&color=white)](https://github.com/antares-sql/antares/stargazers)  
   Modern, fast open-source SQL client built with Electron and Vue supporting MySQL/MariaDB, PostgreSQL, SQLite, and Firebird with mock data generation and multi-tab query execution.
 
-- **[Querybook](https://github.com/pinterest/querybook)** [![GitHub stars](https://img.shields.io/github/stars/pinterest/querybook?style=social&color=white)](https://github.com/pinterest/querybook/stargazers)  
+- **[Querybook](https://github.com/pinterest/querybook)** [![GitHub_Stars](https://img.shields.io/github/stars/pinterest/querybook?style=social&color=white)](https://github.com/pinterest/querybook/stargazers)  
   Open-source Big Data IDE and query explorer developed at Pinterest combining a metastore browser with multi-engine SQL notebooks.
 
-- **[Azimutt](https://github.com/azimuttapp/azimutt)** [![GitHub stars](https://img.shields.io/github/stars/azimuttapp/azimutt?style=social&color=white)](https://github.com/azimuttapp/azimutt/stargazers)  
+- **[Azimutt](https://github.com/azimuttapp/azimutt)** [![GitHub_Stars](https://img.shields.io/github/stars/azimuttapp/azimutt?style=social&color=white)](https://github.com/azimuttapp/azimutt/stargazers)  
   Open-source Entity-Relationship Diagram (ERD) and database schema explorer built to help developers navigate massive databases, trace foreign keys, and inspect SQL queries.
 
-- **[Compass (MongoDB Compass Open-Source Core)](https://github.com/mongodb-js/compass)** [![GitHub stars](https://img.shields.io/github/stars/mongodb-js/compass?style=social&color=white)](https://github.com/mongodb-js/compass/stargazers)  
+- **[Compass (MongoDB Compass Open-Source Core)](https://github.com/mongodb-js/compass)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb-js/compass?style=social&color=white)](https://github.com/mongodb-js/compass/stargazers)  
   Open-source codebase behind MongoDB's official desktop GUI for exploring document schemas, running aggregation pipelines, and analyzing query execution stats.
 
-- **[Hue](https://github.com/cloudera/hue)** [![GitHub stars](https://img.shields.io/github/stars/cloudera/hue?style=social&color=white)](https://github.com/cloudera/hue/stargazers)  
+- **[Hue](https://github.com/cloudera/hue)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudera/hue?style=social&color=white)](https://github.com/cloudera/hue/stargazers)  
   Open-source web-based SQL assistant and query explorer for cloud data warehouses, Hive, Impala, PostgreSQL, and MySQL.
 
 ---
